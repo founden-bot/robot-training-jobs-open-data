@@ -1,0 +1,23 @@
+{
+  "name": "robot-training-jobs",
+  "version": "1.1.0",
+  "description": "5 read-only MCP tools for robotics engineer, ROS 2, Isaac Sim, MuJoCo, VLA, teleoperation, and embodied-AI roles and pay benchmarks.",
+  "author": {
+    "name": "RobotTraining.jobs",
+    "email": "hello@robottraining.jobs"
+  },
+  "homepage": "https://robottraining.jobs/robotics-engineer-ai-training-jobs",
+  "repository": "https://github.com/founden-bot/robot-training-jobs-open-data",
+  "privacyPolicyUrl": "https://robottraining.jobs/privacy",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "mcp",
+    "robotics",
+    "ros2",
+    "embodied-ai",
+    "teleoperation",
+    "isaac-sim",
+    "mujoco",
+    "jobs"
+  ]
+}
