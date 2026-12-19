@@ -1,0 +1,13 @@
+{
+  "name": "robot-training-jobs",
+  "version": "1.1.0",
+  "description": "5 read-only MCP tools for live robotics, ROS 2, simulation, VLA, teleoperation, and embodied-AI roles and pay benchmarks via RobotTraining.jobs.",
+  "mcpServers": {
+    "robot-training-jobs": {
+      "url": "https://robottraining.jobs/api/mcp",
+      "type": "http",
+      "timeout": 60000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
