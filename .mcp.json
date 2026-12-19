@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "robot-training-jobs": {
+      "type": "http",
+      "url": "https://robottraining.jobs/api/mcp"
+    }
+  }
+}
