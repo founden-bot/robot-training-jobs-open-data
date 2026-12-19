@@ -103,3 +103,11 @@ curl -s -X POST https://robottraining.jobs/api/mcp \
 ## License & Attribution
 
 Data and benchmarks in this repository are published under **CC BY 4.0**. Cite as: *RobotTraining.jobs (https://robottraining.jobs), snapshot 2026-12-19*.
+
+## Citation & Registries
+
+- **Zenodo Archival DOI (v2.0.0, Dec 2026):** https://doi.org/10.5281/zenodo.25405639 (Concept DOI: `10.5281/zenodo.22900802`)
+- **Official MCP Registry (v1.1.0):** `jobs.robottraining/robot-training-jobs` (`https://registry.modelcontextprotocol.io/v0/servers?search=jobs.robottraining`)
+- **Claude Code Plugin Marketplace:** `.claude-plugin/marketplace.json`
+- **Gemini CLI Extension:** `gemini-extension.json` + `GEMINI.md`
+- **Python CLI (`pip install robottraining-jobs`):** https://pypi.org/project/robottraining-jobs/
