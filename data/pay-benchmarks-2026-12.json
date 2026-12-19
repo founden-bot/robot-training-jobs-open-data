@@ -1,0 +1,66 @@
+{
+  "source": "https://robottraining.jobs/pay.json",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-19",
+  "total_open_direct_roles": 1127,
+  "employers_hiring_live": 92,
+  "specialist_ai_training_eng_roles": 32,
+  "categories": [
+    {
+      "slug": "av-drone-operator",
+      "label": "AV & Drone Operators",
+      "open_roles": 517,
+      "employers_hiring": 38,
+      "median_hourly_usd": 30,
+      "url": "https://robottraining.jobs/roles/av-drone-operator"
+    },
+    {
+      "slug": "fleet-ops",
+      "label": "Robot Fleet Operations",
+      "open_roles": 275,
+      "employers_hiring": 31,
+      "median_hourly_usd": 27,
+      "url": "https://robottraining.jobs/roles/fleet-ops"
+    },
+    {
+      "slug": "egocentric-wearable",
+      "label": "Egocentric & Wearable Capture",
+      "open_roles": 125,
+      "employers_hiring": 12,
+      "median_hourly_usd": 21,
+      "url": "https://robottraining.jobs/roles/egocentric-wearable"
+    },
+    {
+      "slug": "demonstration-collection",
+      "label": "Demonstration Collection",
+      "open_roles": 113,
+      "employers_hiring": 18,
+      "median_hourly_usd": 30,
+      "url": "https://robottraining.jobs/roles/demonstration-collection"
+    },
+    {
+      "slug": "teleoperation",
+      "label": "Robot Teleoperation",
+      "open_roles": 77,
+      "employers_hiring": 17,
+      "median_hourly_usd": 30,
+      "url": "https://robottraining.jobs/roles/teleoperation"
+    },
+    {
+      "slug": "embodied-annotation",
+      "label": "Embodied AI Annotation",
+      "open_roles": 17,
+      "employers_hiring": 12,
+      "median_hourly_usd": 37,
+      "url": "https://robottraining.jobs/roles/embodied-annotation"
+    },
+    {
+      "slug": "robot-qa-eval",
+      "label": "Robot QA & Evaluation",
+      "open_roles": 3,
+      "employers_hiring": 3,
+      "median_hourly_usd": 83,
+      "url": "https://robottraining.jobs/roles/robot-qa-eval"
+    }
+  ]
+}
