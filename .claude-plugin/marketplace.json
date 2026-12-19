@@ -1,0 +1,37 @@
+{
+  "name": "robot-training-jobs",
+  "owner": {
+    "name": "RobotTraining.jobs",
+    "email": "hello@robottraining.jobs"
+  },
+  "metadata": {
+    "description": "Official RobotTraining.jobs plugin marketplace for Claude Code: 5 read-only MCP tools for robotics engineer, ROS 2, Isaac Sim, MuJoCo, VLA, teleoperation, and embodied-AI jobs and hourly pay benchmarks.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "robot-training-jobs",
+      "source": "./plugins/robot-training-jobs",
+      "description": "Search 1,100+ live robotics, ROS 2, simulation, VLA, and teleoperation roles across 90+ physical-AI employers and remote AI-training specialist programs directly from Claude Code.",
+      "version": "1.1.0",
+      "author": {
+        "name": "RobotTraining.jobs",
+        "email": "hello@robottraining.jobs"
+      },
+      "homepage": "https://robottraining.jobs/robotics-engineer-ai-training-jobs",
+      "repository": "https://github.com/founden-bot/robot-training-jobs-open-data",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "mcp",
+        "robotics",
+        "ros2",
+        "embodied-ai",
+        "teleoperation",
+        "isaac-sim",
+        "mujoco",
+        "ai-training",
+        "jobs"
+      ]
+    }
+  ]
+}
