@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "jobs.robottraining/robot-training-jobs",
   "title": "RobotTraining.jobs",
-  "description": "Search 1,100+ live robotics, ROS 2, simulation, VLA, teleoperation & AI-training roles + pay.",
-  "version": "1.1.0",
+  "description": "Search live robot training & AI-training roles, their pay, and what US 1099 pay leaves after tax.",
+  "version": "1.2.0",
   "websiteUrl": "https://robottraining.jobs/data",
   "repository": {
     "url": "https://github.com/founden-bot/robot-training-jobs-open-data",
