@@ -53,7 +53,20 @@ Full CSV in [`data/employers-hiring-2026-12.csv`](data/employers-hiring-2026-12.
 
 ---
 
-## Connect the Zero-Auth Remote MCP Server (v1.1.0)
+## What $10,000 of AI Training Pay Leaves After Tax, by US State (2026)
+
+Most US work on AI training and robot training sites is paid on a 1099, so nobody takes tax out of it. This table shows what a single person keeps of $10,000 of that pay, beside a $45,000 job and as the only income of the year. The last tax payment for 2026 is due on January 15, 2027.
+
+![What $10,000 of contract pay leaves after tax in each US state](data/us-1099-ai-training-pay-map-2026.png)
+
+- **Every state, New York City and Washington, DC:** [`data/us-1099-ai-training-pay-by-state-2026.csv`](data/us-1099-ai-training-pay-by-state-2026.csv)
+- **Your own figures, with what is due in January and what your kind of work can deduct:** https://robottraining.jobs/1099-tax-calculator
+
+The federal figures were checked against [PolicyEngine US](https://github.com/PolicyEngine/policyengine-us), an open-source tax model, and the state figures against it or each state's own published 2026 rates. This is information, not tax advice.
+
+---
+
+## Connect the Zero-Auth Remote MCP Server (v1.2.0)
 
 No API key, no account, and no OAuth setup required.
 
@@ -84,6 +97,7 @@ Add to your `claude_desktop_config.json`, `.mcp.json`, or `.cursor/mcp.json`:
 3. `get_robot_training_pay`: Live median and p25-p75 hourly pay across all 7 robot-training categories.
 4. `get_robot_training_market`: Open counts, 7-day new listings, and hiring employers by country.
 5. `estimate_teleop_pay_and_readiness`: 45-second hourly pay range, screening readiness risks, and top 3 apply matches for `vr-teleop`, `ros2-isaac-sim`, `robotics-eng`, `data-collector`, or `av-operator`.
+6. `calculate_1099_tax`: What someone in the US keeps of contract pay in 2026, what is due to the IRS and their state on January 15, 2027, and what comes with the return, from `contract_pay` and `state` (plus costs, filing status and a job's wages).
 
 ### Quick curl Test
 
@@ -107,7 +121,7 @@ Data and benchmarks in this repository are published under **CC BY 4.0**. Cite a
 ## Citation & Registries
 
 - **Zenodo Archival DOI (v2.0.0, Dec 2026):** https://doi.org/10.5281/zenodo.25405639 (Concept DOI: `10.5281/zenodo.22900802`)
-- **Official MCP Registry (v1.1.0):** `jobs.robottraining/robot-training-jobs` (`https://registry.modelcontextprotocol.io/v0/servers?search=jobs.robottraining`)
+- **Official MCP Registry (v1.2.0):** `jobs.robottraining/robot-training-jobs` (`https://registry.modelcontextprotocol.io/v0/servers?search=jobs.robottraining`)
 - **Claude Code Plugin Marketplace:** `.claude-plugin/marketplace.json`
 - **Gemini CLI Extension:** `gemini-extension.json` + `GEMINI.md`
 - **Python CLI (`pip install robottraining-jobs`):** https://pypi.org/project/robottraining-jobs/
