@@ -2,7 +2,7 @@
   "mcpServers": {
     "robottraining-jobs": {
       "type": "http",
-      "url": "https://robottraining.jobs/api/mcp/grok"
+      "url": "https://robottraining.jobs/api/mcp?source=grok"
     }
   }
 }
