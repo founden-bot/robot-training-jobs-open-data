@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "robottraining-jobs",
+  "version": "1.2.0",
+  "description": "Search live robot-training, teleoperation, ROS 2, simulation, AV/drone operator, and embodied-AI jobs across 90+ robotics employers, live hourly pay medians (p25-p75), pay & screen-readiness estimates, and 2026 US 1099 contractor tax breakdowns. Keyless, read-only Streamable HTTP MCP.",
+  "author": {
+    "name": "RobotTraining.jobs",
+    "email": "hello@robottraining.jobs",
+    "url": "https://robottraining.jobs"
+  },
+  "homepage": "https://robottraining.jobs/data",
+  "repository": "https://github.com/founden-bot/robot-training-jobs-open-data",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "robotics",
+    "ros2",
+    "isaac-sim",
+    "mujoco",
+    "teleoperation",
+    "embodied-ai",
+    "autonomous-vehicles",
+    "drones",
+    "ai-training",
+    "jobs",
+    "pay-benchmarks",
+    "1099-tax",
+    "mcp",
+    "grok",
+    "cursor"
+  ]
+}
