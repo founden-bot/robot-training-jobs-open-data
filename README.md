@@ -4,7 +4,7 @@
 [![Live Hub](https://img.shields.io/badge/Live%20Hub-robottraining.jobs-004BE6)](https://robottraining.jobs/robotics-engineer-ai-training-jobs)
 [![MCP Server](https://img.shields.io/badge/MCP-Zero--Auth%20HTTP-14503C)](https://robottraining.jobs/api/mcp)
 
-Daily-verified **Q1 2027 hourly pay benchmarks**, **live hiring counts across 92 robotics, humanoid, autonomous-vehicle, and drone employers (1,127 open roles)**, **6 specialist robotics engineering tracks** (ROS 2, Isaac Sim/MuJoCo, VLA/LeRobot/ALOHA, UAS/sensors/LiDAR, robotics mechanical/CNC & RTL, fleet ops), and a **zero-auth remote MCP server** (`https://robottraining.jobs/api/mcp`) for **Claude Desktop, Claude Code, Cursor, Windsurf, Perplexity, and Gemini**.
+Daily-verified **Q1 2027 hourly pay benchmarks**, **live hiring counts across 109 robotics, humanoid, autonomous-vehicle, and drone employers (1,837 open roles across 58 countries; 528 postings with explicit hourly pay, $31.45/hr USD median as of 2027-01-02)**, **6 specialist robotics engineering tracks** (ROS 2, Isaac Sim/MuJoCo, VLA/LeRobot/ALOHA, UAS/sensors/LiDAR, robotics mechanical/CNC & RTL, fleet ops), and a **zero-auth remote MCP server** (`https://robottraining.jobs/api/mcp`) for **Claude Desktop, Claude Code, Cursor, Windsurf, Perplexity, and Gemini**.
 
 - **Q1 2027 Robotics Specialist Hub:** https://robottraining.jobs/robotics-engineer-ai-training-jobs
 - **Interactive 45-Second Pay & Screen-Readiness Estimator:** https://robottraining.jobs/tools/teleop-pay-and-screen-estimator?background=ros2-isaac-sim
@@ -125,3 +125,13 @@ Data and benchmarks in this repository are published under **CC BY 4.0**. Cite a
 - **Claude Code Plugin Marketplace:** `.claude-plugin/marketplace.json`
 - **Gemini CLI Extension:** `gemini-extension.json` + `GEMINI.md`
 - **Python CLI (`pip install robottraining-jobs`):** https://pypi.org/project/robottraining-jobs/
+
+## January 2027 Benchmark Release (`v2027.01.02`)
+
+Verified live snapshot from **2027-01-02** (CC BY 4.0): **1,837 open roles** across **109 employers** and **58 countries** (Robot Fleet Operations: 812, AV & Drone Operators: 588, Egocentric & Wearable Capture: 186, Data & Demonstration Collection: 102, Robot Teleoperation: 87, Embodied-AI Data Annotation: 51, Robot Task Evaluation & QA: 11; 528 postings with explicit hourly pay, median **$31.45/hr USD**).
+
+- **Full CSV (`roles_2027_01_02.csv`):** https://github.com/founden-bot/robot-training-jobs-open-data/releases/download/v2027.01.02/roles_2027_01_02.csv
+- **Employer Summary (`employers_2027_01_02.csv`):** https://github.com/founden-bot/robot-training-jobs-open-data/releases/download/v2027.01.02/employers_2027_01_02.csv
+- **Machine-Readable Summary (`summary_2027_01_02.json`):** https://github.com/founden-bot/robot-training-jobs-open-data/releases/download/v2027.01.02/summary_2027_01_02.json
+- **Keyless RSS/JSON/XML Feeds for Discord, Slack & Research Pipelines:** https://robottraining.jobs/job-feeds
+
