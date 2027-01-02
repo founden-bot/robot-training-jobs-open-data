@@ -1,0 +1,110 @@
+company,open_roles,countries,categories,median_hourly_usd
+TSMG,679,AE;AT;AU;BE;BG;CA;CH;CL;CO;CY;CZ;DE;DK;EC;EE;ES;FI;FR;GB;GR;HR;HU;ID;IE;IT;JP;KH;LT;LU;LV;MX;MY;NL;NO;NZ;PE;PH;PL;PT;RO;SA;SE;SG;SI;SK;TH;US;VN;ZA,AV & Drone Operators;Data & Demonstration Collection;Egocentric & Wearable Capture;Robot Fleet Operations;Robot Teleoperation,
+Tesla,181,AU;CZ;ES;FR;GB;HK;IN;KR;MY;NZ;PL;SG;US,AV & Drone Operators;Data & Demonstration Collection;Robot Fleet Operations,27.26
+Amazon,126,US,Robot Fleet Operations,33.7
+YPAI,120,AT;AU;BE;BR;CA;CH;CO;DE;DK;EG;ES;FI;FR;GB;GR;IE;IL;IN;IT;JP;KE;MX;NL;NO;NZ;PH;PL;PT;RO;SE;US;ZA,Data & Demonstration Collection;Egocentric & Wearable Capture;Embodied-AI Data Annotation;Robot Task Evaluation & QA,24.0
+Amazon Prime Air,94,US,AV & Drone Operators;Robot Fleet Operations,32.0
+Transdev,54,US,AV & Drone Operators;Robot Fleet Operations,26.5
+HireArt,35,US,AV & Drone Operators;Data & Demonstration Collection;Embodied-AI Data Annotation;Robot Fleet Operations;Robot Task Evaluation & QA;Robot Teleoperation,32.0
+Zoox,27,US,AV & Drone Operators;Robot Fleet Operations;Robot Teleoperation,51.5
+Figure AI,26,BR;MX;US,Data & Demonstration Collection;Embodied-AI Data Annotation;Robot Fleet Operations;Robot Teleoperation,32.0
+Formic,26,US,Robot Fleet Operations,28.5
+Symbotic,24,MX;US,Robot Fleet Operations,23.25
+micro1,24,FR;JP;US,Data & Demonstration Collection;Egocentric & Wearable Capture,30.0
+Moove,23,AE;SG;US,AV & Drone Operators;Robot Fleet Operations,46.0
+Ocado Group,19,CA;GB;KR;PL;US,Robot Fleet Operations,40.16
+Anduril Industries,16,AE;GB;US,AV & Drone Operators;Robot Fleet Operations,49.28
+Avride,15,US,AV & Drone Operators;Embodied-AI Data Annotation;Robot Fleet Operations,25.0
+Saronic,14,US,AV & Drone Operators;Robot Fleet Operations,62.5
+DoorDash Labs,13,MX;US,AV & Drone Operators;Robot Fleet Operations,35.1
+Gatik,13,CA;US,AV & Drone Operators;Robot Fleet Operations,27.0
+Zipline,13,NG;US,AV & Drone Operators;Robot Fleet Operations,31.5
+ISEE,13,US,AV & Drone Operators;Robot Fleet Operations,
+Path Robotics,10,US,Robot Fleet Operations,
+Exotec,10,FR;IE;JP;NL;US,Robot Fleet Operations,
+Shield AI,10,UA;US,AV & Drone Operators;Robot Fleet Operations,44.5
+Aurora Innovation,9,US,AV & Drone Operators;Robot Fleet Operations,34.75
+Waabi,9,US,AV & Drone Operators;Robot Fleet Operations;Robot Task Evaluation & QA,37.0
+Coco Robotics,8,GB;US,Robot Fleet Operations,22.0
+Nuro,8,US,AV & Drone Operators;Embodied-AI Data Annotation;Robot Fleet Operations,29.5
+Robot.com (Kiwibot),8,US,Robot Fleet Operations,21.5
+Tutor Intelligence,8,US,Robot Fleet Operations;Robot Teleoperation,25.5
+Vay,8,US,AV & Drone Operators;Robot Fleet Operations;Robot Teleoperation,15.0
+Scout AI,7,US,AV & Drone Operators;Robot Fleet Operations,37.5
+Torc Robotics,7,CA;US,AV & Drone Operators;Embodied-AI Data Annotation,
+Flexdrive (Lyft),6,US,Robot Fleet Operations,22.62
+Kodiak AI,6,US,AV & Drone Operators;Robot Fleet Operations,37.0
+AeroVect,5,US,AV & Drone Operators;Robot Fleet Operations,
+Avomo,5,US,Robot Fleet Operations,21.0
+Wayve,5,DE;JP;US,AV & Drone Operators;Robot Fleet Operations,
+Nimble Robotics,5,US,Data & Demonstration Collection;Robot Fleet Operations,35.0
+Skild AI,5,IN;US,Embodied-AI Data Annotation;Robot Fleet Operations;Robot Teleoperation,27.5
+Telexistence,5,JP,Data & Demonstration Collection;Robot Fleet Operations,
+FS Studio,5,US,Robot Teleoperation,
+Collaborative Robotics,5,US,Data & Demonstration Collection,24.5
+Serve Robotics,4,AU;US,Robot Fleet Operations,22.0
+Humanoid,4,DE;GB;US,Robot Fleet Operations,
+Welo Data,4,US,Data & Demonstration Collection;Embodied-AI Data Annotation;Robot Fleet Operations,46.75
+Latitude AI,4,US,AV & Drone Operators;Robot Task Evaluation & QA,33.73
+Sereact,4,CH;DE;US,Robot Fleet Operations;Robot Teleoperation,
+Physical Intelligence,4,US,Data & Demonstration Collection;Robot Fleet Operations;Robot Teleoperation,25.0
+Rhoda AI,4,DE;US,Data & Demonstration Collection;Robot Teleoperation,
+Genesis AI,4,FR;US,Data & Demonstration Collection;Embodied-AI Data Annotation,
+Hub.xyz,4,US,Egocentric & Wearable Capture,
+Skydio,3,US,AV & Drone Operators;Robot Fleet Operations,65.0
+Dexory,3,GB;US,Robot Fleet Operations,
+Pyka,3,US,AV & Drone Operators;Robot Fleet Operations,37.0
+Gecko Robotics,3,AE;US,Robot Fleet Operations,
+Skyways,3,US,AV & Drone Operators;Robot Fleet Operations,
+Applied Intuition,3,JP,AV & Drone Operators;Robot Fleet Operations,
+BRINC,3,US,AV & Drone Operators;Robot Fleet Operations,
+Arctic Engines,3,IN,Egocentric & Wearable Capture;Embodied-AI Data Annotation,
+Mindy Support,3,UA,Egocentric & Wearable Capture,
+Starship Technologies,2,DE;GB,Robot Fleet Operations,
+Pickle Robot,2,US,Robot Fleet Operations;Robot Task Evaluation & QA,35.0
+Pronto,2,US,AV & Drone Operators;Robot Fleet Operations,34.0
+Stack AV,2,US,Robot Fleet Operations,34.5
+Dyna Robotics,2,US,Robot Fleet Operations,26.0
+Generalist AI,2,US,Robot Fleet Operations,
+ALTEN Technology USA,2,US,Robot Fleet Operations,
+Matternet,2,US,Robot Fleet Operations,42.5
+Contoro Robotics,2,US,Robot Fleet Operations,
+Monumental,2,NL,Robot Fleet Operations;Robot Teleoperation,
+1X Technologies,2,US,Embodied-AI Data Annotation;Robot Fleet Operations,
+Reliable Robotics,2,US,AV & Drone Operators;Robot Fleet Operations,
+Beep,2,US,AV & Drone Operators,22.0
+PlusAI,2,US,AV & Drone Operators,
+Sunday Robotics,2,US,Data & Demonstration Collection,35.0
+Instawork,2,IN,Data & Demonstration Collection,
+imito,2,,Egocentric & Wearable Capture,
+Gather AI,1,US,Robot Fleet Operations,25.0
+Corvus Robotics,1,US,Robot Fleet Operations,
+Locus Robotics,1,ES,Robot Fleet Operations,
+Diligent Robotics,1,US,Robot Fleet Operations,
+Sovrano AI,1,,Robot Task Evaluation & QA,
+CHAOS Industries,1,US,AV & Drone Operators,
+Motional,1,US,Robot Fleet Operations,
+Agility Robotics,1,US,Robot Fleet Operations,
+Manna,1,US,Robot Fleet Operations,
+Mach Industries,1,US,Robot Fleet Operations,35.0
+Robust AI,1,US,Robot Fleet Operations,
+Built Robotics,1,US,Robot Fleet Operations,
+OSARO,1,KR,Robot Fleet Operations,
+Rugged Robotics,1,US,Robot Fleet Operations,
+TransPerfect DataForce,1,FR,Robot Teleoperation,
+Bedrock Robotics,1,US,Embodied-AI Data Annotation,
+May Mobility,1,US,AV & Drone Operators,
+Noble Machines,1,US,Robot Teleoperation,40.0
+Aerospace engineering firm,1,US,AV & Drone Operators,
+120ft,1,SE,Robot Teleoperation,
+Enact Intelligence,1,CH,Robot Teleoperation,
+Dexmate,1,SG,Data & Demonstration Collection,
+Nidus,1,US,Robot Teleoperation,30.0
+Adexis,1,GB,Data & Demonstration Collection,
+Wing,1,US,AV & Drone Operators,
+RoboForce,1,US,Data & Demonstration Collection,30.0
+Neros,1,US,AV & Drone Operators,
+Sama,1,US,Data & Demonstration Collection,25.0
+Droyd,1,US,Robot Teleoperation,22.5
+Mindrift,1,US,Egocentric & Wearable Capture,
+Workstream,1,PH,Egocentric & Wearable Capture,
