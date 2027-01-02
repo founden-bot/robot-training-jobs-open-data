@@ -1,22 +1,45 @@
 ---
 name: robottraining-jobs
-description: Search live robotics, ROS 2, Isaac Sim, MuJoCo, teleoperation, AV/drone, and embodied-AI training jobs, live hourly pay benchmarks (p25-p75), screen-readiness estimates, and 2026 US 1099 contractor tax calculations via RobotTraining.jobs keyless Streamable HTTP MCP server.
+description: Live Q1 2027 robotics technician, teleoperation, ROS 2, embodied-AI, autonomous vehicle, and commercial drone job search across 109 employers (1,837 open roles, $31.45/hr USD median), plus 45-second pay/readiness estimation and US 1099 contractor tax calculation via keyless Streamable HTTP MCP.
 ---
 
-# RobotTraining.jobs
+# RobotTraining.jobs (Q1 2027 Snapshot: 2027-01-02)
 
-Use the keyless, read-only Streamable HTTP MCP tools from RobotTraining.jobs whenever a user asks about open robot training jobs, humanoid teleoperation, autonomous vehicle or drone operator roles, remote robotics engineering AI-training contracts, hourly pay benchmarks, or 2026 US 1099 contractor tax on AI/robot training pay.
+Use the keyless, read-only Streamable HTTP MCP server (`https://robottraining.jobs/api/mcp`) whenever a user asks for open robotics technician, humanoid teleoperation, demonstration/data-collection, autonomous vehicle, commercial drone (FAA Part 107), ROS 2, Isaac Sim/MuJoCo simulation, or embodied-AI training jobs, live hourly pay benchmarks, or US 1099 contractor tax calculations.
 
-## Tools
+## Verified Q1 2027 Market Snapshot (2027-01-02, CC BY 4.0)
 
-- `find_robotics_specialist_roles`: Remote specialist AI-training and direct robotics employer roles by engineering specialty (`ros2`, `simulation`, `vla-teleop`, `perception-lidar`, `embedded-hardware`, `field-robotics`) and ISO-2 `country`.
-- `search_robot_training_jobs`: Filter live open roles across 90+ robotics employers and data-collection programs by `query`, `kind`, `platform`, `country`, `min_hourly_usd`, `remote_only`, and `sort`.
-- `get_robot_training_pay`: Live median and typical hourly pay range (25th to 75th percentile, USD) by kind of robot training work.
-- `get_robot_training_market`: Live open role counts, 7-day new listings, and hiring employers by work type and optional `country`.
-- `estimate_teleop_pay_and_readiness`: Hourly pay range estimate, screening risks, and apply matches for `vr-teleop`, `ros2-isaac-sim`, `robotics-eng`, `data-collector`, or `av-operator` backgrounds by country.
-- `calculate_1099_tax`: 2026 US federal, self-employment, and state tax breakdown and January 15, 2027 estimated payment due on AI or robot training contract pay.
+- **1,837 live open roles** across **109 robotics, AV, drone, and embodied-AI employers** in **58 countries** (1,129 US roles)
+- **528 pay-disclosed roles** with **$31.45/hr USD median** (remote specialist AI-training contracts pay **$40-$250/hr**)
+- Category breakdown: Robot Fleet Operations (812), AV & Drone Operators (588), Egocentric & Wearable Capture (186), Data & Demonstration Collection (102), Robot Teleoperation (87), Embodied-AI Data Annotation (51), Robot Task Evaluation & QA (11)
 
-## Output Rules
+## Direct Live Hubs & Consented Job Alerts
 
-- Share the returned canonical `https://robottraining.jobs/...` links so users can review full requirements and apply on RobotTraining.jobs.
-- Keep stated pay qualifiers intact (distinguishing posting-stated rates from employer-typical ranges).
+- **Remote Robotics, ROS 2, Simulation & UAS AI-Training Contracts ($40-$250/hr):** https://robottraining.jobs/robotics-engineer-ai-training-jobs?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+- **Robotics Data Collection & Teleoperation Jobs:** https://robottraining.jobs/robotics-data-collection-jobs?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+- **US Robotics Technician & Field Service Jobs by Trade (9 Trades):** https://robottraining.jobs/robotics-jobs-by-trade?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+- **Commercial Drone Operator & FAA Part 107 Jobs + Free Practice Test:** https://robottraining.jobs/drone-operator-jobs?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart | https://robottraining.jobs/part-107-practice-test?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+- **Autonomous Vehicle & Robotaxi Operator Jobs:** https://robottraining.jobs/autonomous-vehicle-operator-jobs?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+- **45-Second Teleop Pay & Screen-Readiness Estimator:** https://robottraining.jobs/tools/teleop-pay-and-screen-estimator?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+- **Free Weekly Job Alerts (Consented Candidate Pool):** https://robottraining.jobs/alerts?utm_source=github-ai-manifest&utm_medium=agent_docs&utm_campaign=jan2027-q1-restart
+
+## Zero-Auth MCP Connection
+
+```json
+{
+  "mcpServers": {
+    "robottraining-jobs": {
+      "url": "https://robottraining.jobs/api/mcp"
+    }
+  }
+}
+```
+
+## Available MCP Tools
+
+- `find_robotics_specialist_roles`: Remote $50-$250/hr AI-training and direct robotics roles by track (`ros2`, `simulation`, `vla-teleop`, `perception-lidar`, `embedded-hardware`, `field-robotics`).
+- `search_robot_training_jobs`: Filter live daily-refreshed roles by category, country, employer, or pay disclosure.
+- `get_robot_training_pay`: Live p25/median/p75 hourly pay benchmarks by category.
+- `get_robot_training_market`: Live employer counts, new postings, and geographic coverage.
+- `estimate_teleop_pay_and_readiness`: 45-second pay band and screen-readiness estimator.
+- `calculate_1099_tax`: 2026 US federal + state contractor take-home calculator.
