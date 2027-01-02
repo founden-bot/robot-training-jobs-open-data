@@ -135,3 +135,18 @@ Verified live snapshot from **2027-01-02** (CC BY 4.0): **1,837 open roles** acr
 - **Machine-Readable Summary (`summary_2027_01_02.json`):** https://github.com/founden-bot/robot-training-jobs-open-data/releases/download/v2027.01.02/summary_2027_01_02.json
 - **Keyless RSS/JSON/XML Feeds for Discord, Slack & Research Pipelines:** https://robottraining.jobs/job-feeds
 
+## Live Open Mirrors, Python CLI & Non-ChatGPT AI Discovery (January 2, 2027)
+
+- **Python Package (PyPI v1.2.0):** https://pypi.org/project/robottraining-jobs/1.2.0/ (`pip install -U robottraining-jobs`)
+- **Interactive HTML Pay Benchmark (RPubs):** https://rpubs.com/robottrainingjobs/q1-2027-robotics-pay-benchmark
+- **Kaggle Open Dataset (Version 4, Jan 2, 2027):** https://www.kaggle.com/datasets/allenwells/robot-training-job-market-open-roles-and-pay/versions/4
+- **Zenodo Archival DOI (v2.2.0):** https://doi.org/10.5281/zenodo.25890843
+- **Internet Archive Mirror:** https://archive.org/details/robottraining-jobs-labor-market-2027-01
+- **Official MCP Registry (v1.2.0):** `jobs.robottraining/robot-training-jobs` (`https://robottraining.jobs/api/mcp`)
+- **A2A Registry & Agent Discovery:** https://www.a2a-registry.org/agent/jobs.robottraining.robottrainingjobs | https://a2ascout.com | https://a2a.directory/agents/robottraining-jobs | https://glama.ai/mcp/connectors/jobs.robottraining/robot-training-jobs
+- **Direct Candidate Hubs & Weekly Job Alerts:**
+  - Remote Robotics, ROS 2, Simulation & UAS AI-Training Contracts ($40-$250/hr): https://robottraining.jobs/robotics-engineer-ai-training-jobs?utm_source=github-readme&utm_medium=open_data&utm_campaign=jan2027-q1-restart
+  - Robotics Data Collection & Teleoperation Jobs: https://robottraining.jobs/robotics-data-collection-jobs?utm_source=github-readme&utm_medium=open_data&utm_campaign=jan2027-q1-restart
+  - US Robotics Technician Jobs by Trade (9 Trades): https://robottraining.jobs/robotics-jobs-by-trade?utm_source=github-readme&utm_medium=open_data&utm_campaign=jan2027-q1-restart
+  - Commercial Drone Operator & FAA Part 107 Jobs + Free Practice Test: https://robottraining.jobs/drone-operator-jobs?utm_source=github-readme&utm_medium=open_data&utm_campaign=jan2027-q1-restart | https://robottraining.jobs/part-107-practice-test?utm_source=github-readme&utm_medium=open_data&utm_campaign=jan2027-q1-restart
+  - Free Weekly Robotics & Teleop Job Alerts: https://robottraining.jobs/alerts?utm_source=github-readme&utm_medium=open_data&utm_campaign=jan2027-q1-restart
