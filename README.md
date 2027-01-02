@@ -8,6 +8,7 @@ Daily-verified **Q1 2027 hourly pay benchmarks**, **live hiring counts across 10
 
 - **Q1 2027 Robotics Specialist Hub:** https://robottraining.jobs/robotics-engineer-ai-training-jobs
 - **Interactive 45-Second Pay & Screen-Readiness Estimator:** https://robottraining.jobs/tools/teleop-pay-and-screen-estimator?background=ros2-isaac-sim
+- **Interactive Robotics Stack Matcher (ROS 2, LeRobot SO-101, VLA, Cloud GPUs & Practice Kits):** https://robottraining.jobs/tools/robotics-stack-matcher
 - **Live Machine-Readable Index:** https://robottraining.jobs/llms.txt | https://robottraining.jobs/llms-full.txt
 - **CC BY 4.0 Live JSON Endpoints:** https://robottraining.jobs/pay.json | https://robottraining.jobs/roles.json | https://robottraining.jobs/openapi.json
 
@@ -113,6 +114,7 @@ curl -s -X POST https://robottraining.jobs/api/mcp \
 
 - **Per-Hire Candidate Introductions ($0 upfront, non-exclusive):** https://robottraining.jobs/partners/per-hire#start
 - **Flat Monthly Direct ATS Apply Links ($299/month, all open roles):** https://robottraining.jobs/partners/sponsored-roles
+- **Specialist Intro Subscription ($699/month, opted-in robotics candidate pool, $0 per-hire fee):** https://robottraining.jobs/partners/specialist-intros
 
 ## License & Attribution
 
